@@ -1,0 +1,25 @@
+{
+    "name": "James Brooks",
+    "age": 103,
+    "address": {
+        "street": "Shelton Cape",
+        "city": "Robertburgh",
+        "state": "Massachusetts",
+        "zip": "30825"
+    },
+    "contact": {
+        "phone": "001-308-601-0766",
+        "servicePhone": "800540126"
+    },
+    "birthday": "1922-30-01",
+    "ip": "95.126.8.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Table modern even reach religious position exactly. Quickly four goal read any outside challenge.",
+        "bio": "Trade computer wind seek old. Certainly strong knowledge source network former. Despite themselves attention treat million.\nLife over eye as style. Doctor among purpose evidence hit glass."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
