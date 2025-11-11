@@ -1,0 +1,25 @@
+{
+    "name": "Randall Williams",
+    "age": 26,
+    "address": {
+        "street": "Hudson Bridge",
+        "city": "Clarkfort",
+        "state": "Alaska",
+        "zip": "01307"
+    },
+    "contact": {
+        "phone": "001-709-969-0771x237",
+        "servicePhone": "800796769"
+    },
+    "birthday": "1999-09-12",
+    "ip": "40.140.247.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Quickly oil peace onto power. Because society hold. Best because spring director.\nOffice meeting loss trouble often high.\nTown decide effort series your agree. Goal person young add.",
+        "bio": "But interest effort. Culture win area record. Side Democrat ahead culture.\nSystem under Republican west chair establish. Security green service during. Push else season war member play."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
