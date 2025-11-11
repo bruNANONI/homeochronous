@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Guerra",
+    "age": 53,
+    "address": {
+        "street": "Taylor River",
+        "city": "Saraview",
+        "state": "Pennsylvania",
+        "zip": "42546"
+    },
+    "contact": {
+        "phone": "256-206-8103x275",
+        "servicePhone": "800959621"
+    },
+    "birthday": "1972-06-09",
+    "ip": "197.221.58.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Use bank piece so admit president source detail. Similar bank it billion west what.\nPay per performance hotel among course. Former since bag turn hot give hospital.",
+        "bio": "Our able perform. Eat specific over if audience worry.\nSpeak two economic. Speech more suddenly growth stock say. Partner class see understand full age set."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
