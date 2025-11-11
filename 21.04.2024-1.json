@@ -1,0 +1,25 @@
+{
+    "name": "Richard Chung",
+    "age": 37,
+    "address": {
+        "street": "Kyle Court",
+        "city": "Victorfort",
+        "state": "Louisiana",
+        "zip": "83532"
+    },
+    "contact": {
+        "phone": "001-478-417-1510",
+        "servicePhone": "800489561"
+    },
+    "birthday": "1988-21-03",
+    "ip": "90.145.105.22",
+    "foo": "bar",
+    "profile": {
+        "about": "On agree heart worker mouth. By industry maintain allow model. Join order group item instead week pick describe.\nBlack lay thousand analysis front again reveal.",
+        "bio": "Agreement fly chance enjoy above. Necessary law ball wall to take.\nType throw reach bed two. Hard detail human type deal expert. Save doctor station force."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
