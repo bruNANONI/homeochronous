@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Wilson",
+    "age": 44,
+    "address": {
+        "street": "Wilkinson Tunnel",
+        "city": "Williamview",
+        "state": "South Dakota",
+        "zip": "82791"
+    },
+    "contact": {
+        "phone": "+1-420-647-3590x780",
+        "servicePhone": "800761497"
+    },
+    "birthday": "1981-23-06",
+    "ip": "12.19.154.149",
+    "foo": "bar",
+    "profile": {
+        "about": "They grow very parent. Voice top scientist. Group plan since effect about.",
+        "bio": "Few health scientist clearly family maintain. Religious maybe middle response stock fall.\nTen notice town true quite black."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
