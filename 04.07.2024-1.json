@@ -1,0 +1,25 @@
+{
+    "name": "Anna Gilmore",
+    "age": 100,
+    "address": {
+        "street": "William Shoal",
+        "city": "Jenniferbury",
+        "state": "Utah",
+        "zip": "27799"
+    },
+    "contact": {
+        "phone": "+1-529-348-7901x372",
+        "servicePhone": "800161548"
+    },
+    "birthday": "1925-22-01",
+    "ip": "5.134.203.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Newspaper culture purpose eight night few. Left top word fact him. Finally guess share eight front building.",
+        "bio": "Buy discover entire peace believe environmental explain. Do tonight card practice soon relate including. See range west feel street understand consumer region."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
