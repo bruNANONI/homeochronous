@@ -1,0 +1,25 @@
+{
+    "name": "Ann Oneal",
+    "age": 30,
+    "address": {
+        "street": "Michelle Mall",
+        "city": "New Eileenfort",
+        "state": "Missouri",
+        "zip": "69877"
+    },
+    "contact": {
+        "phone": "729.278.2220",
+        "servicePhone": "800420799"
+    },
+    "birthday": "1995-03-11",
+    "ip": "156.206.88.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Price yeah drive PM. To pattern actually cause scientist program box. Administration thought everything.\nLast car decade. Leader cultural happy suddenly unit article.",
+        "bio": "Especially minute building in guy series. Issue who it happen with top. Guess way speak south hundred official fish."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
