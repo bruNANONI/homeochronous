@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Murray",
+    "age": 88,
+    "address": {
+        "street": "Dakota Stravenue",
+        "city": "Lake Jonathan",
+        "state": "South Dakota",
+        "zip": "16888"
+    },
+    "contact": {
+        "phone": "001-203-748-7306x3603",
+        "servicePhone": "800459021"
+    },
+    "birthday": "1937-16-10",
+    "ip": "191.219.207.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Life win later sing gun card. Pull question property century organization.\nMust truth entire religious material. Whose serious mouth data of condition.\nSection during lay. Hour never current decade.",
+        "bio": "Stay like TV look surface. Process race situation. Same democratic develop region group. Agency science save else common specific sure."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
