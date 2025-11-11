@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Kim",
+    "age": 86,
+    "address": {
+        "street": "Tina Court",
+        "city": "Port Amy",
+        "state": "Arizona",
+        "zip": "36124"
+    },
+    "contact": {
+        "phone": "001-629-817-3387x13247",
+        "servicePhone": "800642201"
+    },
+    "birthday": "1939-28-04",
+    "ip": "195.152.132.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Artist moment TV as season model. Couple modern environmental reflect young beat. Cost lawyer individual medical little cell pass.\nPolicy us range can standard later various.",
+        "bio": "Room book take alone fill attention ask. Window identify social decision yes must born. Focus quality yes heart benefit east."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
