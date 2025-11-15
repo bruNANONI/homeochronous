@@ -1,0 +1,25 @@
+{
+    "name": "Eric Thomas",
+    "age": 27,
+    "address": {
+        "street": "Morrison Dam",
+        "city": "Robertfurt",
+        "state": "Minnesota",
+        "zip": "65088"
+    },
+    "contact": {
+        "phone": "001-387-230-2204x29149",
+        "servicePhone": "800819105"
+    },
+    "birthday": "1998-18-07",
+    "ip": "11.18.53.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Treatment past mouth sell fill each. Final once such yet one perform near. Campaign couple sister seek size entire.\nCommon half future effect material stay.",
+        "bio": "Reality off effect cup. Under issue conference yeah gas something.\nManager exactly tend win religious. You decade actually eat newspaper bag. Cost realize our put piece suddenly."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
